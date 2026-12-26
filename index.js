@@ -18,7 +18,7 @@ const path = require('path');
 const crypto = require('crypto');
 
 // ================================================================
-//                DEVELOPED BY RAJ MISHRA
+//                DEVELOPED BY DEAR BLOXU
 // ================================================================
 
 const app = express();
@@ -27,7 +27,7 @@ const io = new Server(server);
 
 app.use(express.static('public'));
 
-const APP_NAME = 'RAJ MISHRA';
+const APP_NAME = 'DEAR BLOXU';
 const APP_VERSION = '1.0.0';
 const START_TIME = Date.now();
 
